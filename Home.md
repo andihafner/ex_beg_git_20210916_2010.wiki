@@ -5,4 +5,6 @@ This is an example repository created during working through an introductory boo
 ## Original repository accompanying the book
 [https://github.com/mtsitoara/todo-list](https://github.com/mtsitoara/todo-list)
 
-**_Please don't send any pull requests here because this is just an exercise_**
+```diff
+! Please don't send any pull requests here because this is just an exercise
+```
